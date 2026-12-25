@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firing Order: keep the engine alive</title>
+<meta name="description" content="A small engine game. Fire the cylinders 1-3-4-2 at the right moment, by key or tap, and reach the redline.">
+<link rel="icon" href="./piston.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header>
+  <p class="rpm"><output id="rpm">900</output> rpm</p>
+  <div class="gauge" aria-hidden="true"><i id="needle"></i></div>
+  <p class="lives" id="lives" role="img" aria-label="3 misfires left"><i></i><i></i><i></i></p>
+  <button type="button" id="sound" aria-pressed="true">Sound on</button>
+</header>
+<p id="say" aria-live="polite"></p>
+<main id="card">
+  <h1 id="title">Firing Order</h1>
+  <p id="text">Keep this engine alive. When the light reaches a spark plug, fire that cylinder: press its number, or tap it. The order is always <b>1-3-4-2</b>, and it keeps getting faster.</p>
+  <button type="button" id="start">Start the engine</button>
+  <p class="small" id="best"></p>
+</main>
+<div id="pads" role="group" aria-label="Cylinders">
+  <button type="button" data-cylinder="0"><span>1</span></button>
+  <button type="button" data-cylinder="1"><span>2</span></button>
+  <button type="button" data-cylinder="2"><span>3</span></button>
+  <button type="button" data-cylinder="3"><span>4</span></button>
+</div>
+<footer><a href="https://github.com/harshitaanjna29">Harshit Anjana on GitHub</a><a href="https://my-portfolio-seven-nu-25.vercel.app">Portfolio</a></footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
