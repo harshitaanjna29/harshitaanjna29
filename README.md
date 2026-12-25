@@ -1,32 +1,11 @@
-<a href="https://my-portfolio-seven-nu-25.vercel.app">
-  <img src="./Images/banner.webp" width="100%" alt="A car drawn in points of light, as a LiDAR scanner sees it, then a running four-cylinder engine. Text: Cars talk in hex. I make them speak English." />
-</a>
+<p align="center"><a href="https://my-portfolio-seven-nu-25.vercel.app"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./Images/hero-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./Images/hero-still.webp"><source media="(max-width: 600px)" srcset="./Images/hero-m.webp"><img src="./Images/hero.webp" width="100%" align="top" alt="Harshit Anjana. Cars talk in hex. I make them speak English. Software developer: vehicle diagnostics, full-stack applications, and learning AI. Behind the text, a car drawn in points of light turns into a running engine."></picture></a><a href="https://my-portfolio-seven-nu-25.vercel.app"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./Images/decoder-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./Images/decoder-still.webp"><source media="(max-width: 600px)" srcset="./Images/decoder-m.webp"><img src="./Images/decoder.webp" width="100%" align="top" alt="How my tool reads a message. 62 is a positive answer, 10 00 is the coolant temperature, 5A is 50 degrees Celsius. The values are invented."></picture></a><a href="https://my-portfolio-seven-nu-25.vercel.app"><picture><source media="(max-width: 600px)" srcset="./Images/analyzer-m.webp"><img src="./Images/analyzer.webp" width="100%" align="top" alt="UDS Trace Analyzer: a Windows program that turns vehicle diagnostics logs into sentences, and shows what failed and why. Python, PySide6, SQLite. Try the demo."></picture></a><a href="https://my-portfolio-seven-nu-25.vercel.app"><picture><source media="(max-width: 600px)" srcset="./Images/portfolio-m.webp"><img src="./Images/portfolio.webp" width="100%" align="top" alt="My portfolio: a LiDAR-style car and a running engine that follow your scrolling. React, three.js. Open the live site."></picture></a><a href="https://github.com/harshitaanjna29/text_to_speech"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./Images/voice-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./Images/voice-still.webp"><source media="(max-width: 600px)" srcset="./Images/voice-m.webp"><img src="./Images/voice.webp" width="100%" align="top" alt="Voice notes: speak, and the browser writes the note. JavaScript, Web Speech API. View the code."></picture></a><a href="https://github.com/harshitaanjna29/Advance_Java_CDAC"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./Images/spring-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./Images/spring-still.webp"><source media="(max-width: 600px)" srcset="./Images/spring-m.webp"><img src="./Images/spring.webp" width="100%" align="top" alt="Spring Boot apps: library, employee and student applications from PG-DAC. Java, Spring MVC, MySQL. View the code."></picture></a><a href="https://my-portfolio-seven-nu-25.vercel.app"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./Images/skills-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./Images/skills-still.webp"><source media="(max-width: 600px)" srcset="./Images/skills-m.webp"><img src="./Images/skills.webp" width="100%" align="top" alt="What I work with. Languages: Java, C#, Python, JavaScript, TypeScript. Automotive: UDS, ISO-TP, CAN, CAN FD, DBC files. Backend: Spring Boot, .NET, Node.js, Hibernate. Frontend: React, Redux, three.js. Data: PostgreSQL, MySQL, MongoDB, Redis. Tools: Docker, Git, JUnit, Postman. Learning: AI and machine learning."></picture></a></p>
 
-# Hi, I'm Harshit
+<p align="center">
+<a href="https://my-portfolio-seven-nu-25.vercel.app"><img src="./Images/button-portfolio.png" height="46" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/harshitaanjna/"><img src="./Images/button-linkedin.png" height="46" alt="LinkedIn"></a>
+<a href="mailto:aanjnaharshit@gmail.com"><img src="./Images/button-email.png" height="46" alt="Email"></a>
+<a href="https://www.hackerrank.com/harshit_Anjana"><img src="./Images/button-hackerrank.png" height="46" alt="HackerRank"></a>
+<a href="https://instagram.com/harshit_aanjna"><img src="./Images/button-instagram.png" height="46" alt="Instagram"></a>
+</p>
 
-I'm a software developer. I build vehicle diagnostics tools and full-stack applications, and I'm learning artificial intelligence and machine learning.
-
-**[See my portfolio](https://my-portfolio-seven-nu-25.vercel.app)**, with a live 3D scene and a diagnostics demo that runs in your browser.
-
-## Projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| **UDS Trace Analyzer** ([try the demo](https://my-portfolio-seven-nu-25.vercel.app)) | Turns CAN logs from vehicle diagnostics into sentences an engineer can read. The source code is private. | Python, PySide6, SQLite |
-| [My-Portfolio](https://github.com/harshitaanjna29/My-Portfolio) | A LiDAR-style car and a running engine that follow your scrolling | React, three.js |
-| [Voice notes](https://github.com/harshitaanjna29/text_to_speech) | Turns speech into written notes in the browser | JavaScript, Web Speech API |
-| [Spring Boot applications](https://github.com/harshitaanjna29/Advance_Java_CDAC) | Library, employee and student applications from my PG-DAC course | Java, Spring MVC, Spring Boot |
-
-## Languages and tools
-
-[![Java, C#, Python, JavaScript, TypeScript, C++, Spring, .NET, Node.js, React, Redux, three.js, PostgreSQL, MySQL, MongoDB, Redis, Docker, Git](https://skillicons.dev/icons?i=java,cs,py,js,ts,cpp,spring,dotnet,nodejs,react,redux,threejs,postgres,mysql,mongodb,redis,docker,git&perline=9)](https://skillicons.dev)
-
-**Automotive:** UDS (ISO 14229), ISO-TP, CAN and CAN FD logs, DBC files
-
-## Contact
-
-I'm happy to work with others on vehicle software, web and AI projects.
-
-[Email](mailto:aanjnaharshit@gmail.com) · [LinkedIn](https://www.linkedin.com/in/harshitaanjna/) · [HackerRank](https://www.hackerrank.com/harshit_Anjana) · [Instagram](https://instagram.com/harshit_aanjna)
-
-[![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=harshitaanjna29&theme=dark&hide_border=true)](https://git.io/streak-stats)
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=harshitaanjna29&background=05080b&hide_border=true&border_radius=0&stroke=2c3b44&ring=ff7a2e&fire=ff7a2e&currStreakNum=eef4f6&sideNums=eef4f6&currStreakLabel=ff7a2e&sideLabels=7fd0f0&dates=a7b7bf" alt="GitHub contribution streak"></p>
