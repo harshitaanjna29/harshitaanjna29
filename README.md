@@ -1,55 +1,32 @@
-# Hey there <img src="./Images/giphy.webp" width="25px">
+<a href="https://my-portfolio-seven-nu-25.vercel.app">
+  <img src="./Images/banner.webp" width="100%" alt="A car drawn in points of light, as a LiDAR scanner sees it, then a running four-cylinder engine. Text: Cars talk in hex. I make them speak English." />
+</a>
 
-<img
-  align="right"
-  width="32%"
-  src="./Images/programming1.gif"
-/>
+# Hi, I'm Harshit
 
-- 👋 I’m Harshit.
-- 🔭 I’m currently working on Web Development.
-- 🌱 I’m currently learning Artificial Intelligence and Machine Learning.
-- 👯 I’m looking to collaborate on Web and AI Projects. 
-- 📫 How to reach me: aanjnaharshit@gmail.com 
+I'm a software developer. I build vehicle diagnostics tools and full-stack applications, and I'm learning artificial intelligence and machine learning.
 
-<br />
+**[See my portfolio](https://my-portfolio-seven-nu-25.vercel.app)**, with a live 3D scene and a diagnostics demo that runs in your browser.
 
-<h2 align="left">Languages and Tools :</h2>
+## Projects
 
-<br>
+| Project | What it does | Built with |
+|---|---|---|
+| **UDS Trace Analyzer** ([try the demo](https://my-portfolio-seven-nu-25.vercel.app)) | Turns CAN logs from vehicle diagnostics into sentences an engineer can read. The source code is private. | Python, PySide6, SQLite |
+| [My-Portfolio](https://github.com/harshitaanjna29/My-Portfolio) | A LiDAR-style car and a running engine that follow your scrolling | React, three.js |
+| [Voice notes](https://github.com/harshitaanjna29/text_to_speech) | Turns speech into written notes in the browser | JavaScript, Web Speech API |
+| [Spring Boot applications](https://github.com/harshitaanjna29/Advance_Java_CDAC) | Library, employee and student applications from my PG-DAC course | Java, Spring MVC, Spring Boot |
 
-[![My Skills](https://skillicons.dev/icons?i=cpp,java,python,html,css,js,bootstrap,react,nodejs,mongodb,express,nextjs,pug,postman,vscode,eclipse&perline=6)](https://skillicons.dev)
+## Languages and tools
 
-<br>
+[![Java, C#, Python, JavaScript, TypeScript, C++, Spring, .NET, Node.js, React, Redux, three.js, PostgreSQL, MySQL, MongoDB, Redis, Docker, Git](https://skillicons.dev/icons?i=java,cs,py,js,ts,cpp,spring,dotnet,nodejs,react,redux,threejs,postgres,mysql,mongodb,redis,docker,git&perline=9)](https://skillicons.dev)
 
-<h2 align="left">My Stats :</h2>
-<span>
-  
-  
-  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=harshitaanjna29&theme=neon-dark)](https://git.io/streak-stats)
+**Automotive:** UDS (ISO 14229), ISO-TP, CAN and CAN FD logs, DBC files
 
+## Contact
 
-</span>
+I'm happy to work with others on vehicle software, web and AI projects.
 
-<br>
+[Email](mailto:aanjnaharshit@gmail.com) · [LinkedIn](https://www.linkedin.com/in/harshitaanjna/) · [HackerRank](https://www.hackerrank.com/harshit_Anjana) · [Instagram](https://instagram.com/harshit_aanjna)
 
-<h2 align="left">Social Handles :</h2>
-<span padding="10px">
-<a href="https://www.linkedin.com/in/harshit-aanjna-490856175" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn | Harshit" height="35" width="45" /></a>
-<a href="https://instagram.com/harshit_aanjna" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram | Harshit" height="40" width="45" /></a>
-<a href="https://www.hackerrank.com/harshit_Anjana" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="Hackerrank | Harshit" height="40" width="45" /></a>
-
-<hr>
-
-<a href="mailto:aanjnaharshit@gmail.com">
-      <img src="https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:aanjnaharshit@gmail.com" 
-https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg 
-width="85px" height="26px" />
-   </a>
- 
-</span>
-
-<br>
-<br>
-
-![](https://komarev.com/ghpvc/?username=your-github-harshitaanjna29&color=red&style=plastic)
+[![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=harshitaanjna29&theme=dark&hide_border=true)](https://git.io/streak-stats)
